@@ -23,7 +23,7 @@ Terraform code for running a containerized web app on Google Cloud, built as a t
 
 Requirements: Terraform 1.5+, the gcloud CLI, Docker, and a GCP project with billing enabled. These resources incur costs.
 
-Your app (not included) must listen on `0.0.0.0:9090` and return 200 on `/healthz`.
+Your app must listen on `0.0.0.0:9090` and return 200 on `/healthz`.
 
 ```bash
 cp terraform.tfvars.example terraform.tfvars   # set project ID and alert email
